@@ -1,0 +1,10 @@
+{
+  "name": "lodash",
+  "version": "4.17.21",
+  "size": 72500,
+  "gzip": 25800,
+  "hasJsSideEffects": true,
+  "description": "Lodash modular utilities.",
+  "repository": "https://github.com/lodash/lodash",
+  "scoped": false
+}

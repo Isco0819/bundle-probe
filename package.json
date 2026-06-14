@@ -1,0 +1,27 @@
+{
+  "name": "bundle-probe",
+  "version": "0.1.0",
+  "description": "Check npm package bundle sizes via bundlephobia — MCP server + npx CLI",
+  "type": "module",
+  "bin": {
+    "bundle-probe": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest --config jest.config.json",
+    "start": "node dist/cli.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.17.57",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
